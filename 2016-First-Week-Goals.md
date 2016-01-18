@@ -1,5 +1,5 @@
 * By end of Sunday everyone working in pairs should have created, downloaded, and run one of the programs from WPI samples on G2. 
-** For documentation see: http://wpilib.screenstepslive.com/s/4485/m/13809/c/57246
+    ***  For documentation see: http://wpilib.screenstepslive.com/s/4485/m/13809/c/57246
 ** Radio needs to be configured for the home mode (see http://wpilib.screenstepslive.com/s/4485/m/13503) and connected to the driver station
 ** Programmers understand the different views in the driver station and their importance: test mode, SmartDashboard, logs, … 
 * By end of the week, drive train programming group should be actually driving around using arcade drive (using G2) and be comfortable with the code 
