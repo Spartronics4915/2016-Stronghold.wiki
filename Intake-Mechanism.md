@@ -1,4 +1,4 @@
-The intake/shooting mechanism is a tube that uses 2? flywheels to suck the boulder in (?with the ability to spit out the boulder?), then later will use a pneumatic system to punch the boulder back into the flywheels and eject the ball. The entire tube will be on a motor that can move it from a low, boulder retrieving angle to an elevated, shooting angle. 
+The intake/shooting mechanism is a tube that uses 2 flywheels to suck the boulder in(these will later serve to shoot the boulder as well), then uses a pneumatic system to eject the ball back into the flywheels. The entire tube will be on a motor that can move it from a low, boulder retrieving angle to an elevated, shooting angle. 
 
 Limit switches will be useful to bound the upper and lower angles of the tube.
 
