@@ -9,3 +9,5 @@ Camera will be important for aiding the driver to acquire the boulder, especiall
 Todo: 
 * Need to investigate how to interface the shooting mechanism to the vision system for targeting purposes.
 * Driver controls (separate intake/shooting joystick or combined joystick controls with w/ driving) and joysticks or other control interfaces (ex. d-pad) needs to be identified.
+
+Here is a link to the onshape file, it might need to be shared with you. https://cad.onshape.com/documents/e82192ef293a4d04ae16431c/w/711f611c16e24dd0a56e21d3/e/86c5c04c0c7f4607855ff41d
