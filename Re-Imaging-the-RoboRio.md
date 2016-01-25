@@ -1,1 +1,1 @@
-The backup driver station has the files already installed and all you need is the printer USB cable from Chee. Instructions: https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio#!prettyPhoto 
+The backup driver station has the files already installed and all you need is the printer USB cable from Chee. Instructions: https://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio#!prettyPhoto then add the Java to the ROborio
