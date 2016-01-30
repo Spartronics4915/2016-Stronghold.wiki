@@ -4,9 +4,9 @@ Go to that webpage to configure it, to set the name and IP to our official team 
 
 Vision  team can get axis camera functioning  now.  This coupled with a "photonic cannon" (ie flashlight) may make a sufficient guide for a human-based shooting solution.
 
-○ https://wpilib.screenstepslive.com/s/3120/m/8559/l/89729-configuring-an-axis-camera
-○ Access  via:  root, passwd: admin
-○ Added user: FRC, password: FRC
-○ Configured for DHCP connection
+* https://wpilib.screenstepslive.com/s/3120/m/8559/l/89729-configuring-an-axis-camera
+* Access  via:  root, passwd: admin
+* Added user: FRC, password: FRC
+* Configured for DHCP connection
 
 Renamed to axis-camera4915 following: 
