@@ -10,3 +10,5 @@ Vision  team can get axis camera functioning  now.  This coupled with a "photoni
 * Configured for DHCP connection
 
 Renamed to axis-camera4915 following: 
+
+http://wpilib.screenstepslive.com/s/4485/m/24194/l/320463-using-the-axis-camera-at-single-network-events
