@@ -10,16 +10,14 @@ Our Contact for Sponsorship: - Jennifer Deauville  (jdeauville@nvidia.com)
  
 ------------------------------------
 
-To initialize a new jetson board: 
-
-(http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_User_Guide.pdf)
+To initialize a new jetson board: (see [jetson tk1 user guide](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_User_Guide.pdf))
 
 1. plugin ethernet (dhcp), hdmi, keyboard, mouse
 1. plugin power
 1. login as ubuntu, password ubuntu
 1. run 'sudo $HOME/NVIDIA_INSTALLER/installer.sh'
 1. reboot  (should log into GUI as user ubuntu)
-1. only update after a variety of cleanups are performed (http://elinux.org/Jetson_TK1#Setting_up_a_new_board)
+1. only update after a variety of cleanups are performed (see [wiki newboard setup] (http://elinux.org/Jetson_TK1#Setting_up_a_new_board))
     1. skip eMMC step (full flash is already available)
     1. skip apt-get hold step (seems to have been resolved)
     1. sudo apt-add-repository universe
@@ -28,7 +26,7 @@ To initialize a new jetson board:
     1. gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', \
     'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', \
     'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
-1. install jetpack
+1. install jetpack (requires x64 ubuntu host)
 
 
 
