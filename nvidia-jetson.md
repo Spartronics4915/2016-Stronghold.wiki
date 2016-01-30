@@ -1,15 +1,35 @@
 Our Contact for Sponsorship: - Jennifer Deauville  (jdeauville@nvidia.com)
 
-NVIDIA logo and guidelines https://drive.google.com/open?id=0B3hjyFjTc53rQmZnNjlIZnVWcTg
+- NVIDIA logo and guidelines https://drive.google.com/open?id=0B3hjyFjTc53rQmZnNjlIZnVWcTg
+- Developer site: Jetson Embedded Platform  https://developer.nvidia.com/embedded-computing
+- Tutorials (OpenCV, VisionWorks, Developer Tools) https://developer.nvidia.com/embedded/learn/tutorials
+- Jetson & Embedded Systems Forum  https://devtalk.nvidia.com/default/board/139/embedded-systems/
+- NVIDIA Embedded Systems webpage http://www.nvidia.com/object/embedded-systems.html
+- Jetson TX1 Developer Kit http://www.nvidia.com/object/jetson-tx1-dev-kit.html
+- Jetson TX1 EDU Discount Application Page http://www.nvidia.com/object/edu-discount.html
+ 
+------------------------------------
 
-Developer site: Jetson Embedded Platform  https://developer.nvidia.com/embedded-computing
+To initialize a new jetson board: 
 
-Tutorials (OpenCV, VisionWorks, Developer Tools) https://developer.nvidia.com/embedded/learn/tutorials
+(http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_User_Guide.pdf)
 
-Jetson & Embedded Systems Forum  https://devtalk.nvidia.com/default/board/139/embedded-systems/1
+1. plugin ethernet (dhcp), hdmi, keyboard, mouse
+1. plugin power
+1. login as ubuntu, password ubuntu
+1. run 'sudo $HOME/NVIDIA_INSTALLER/installer.sh'
+1. reboot  (should log into GUI as user ubuntu)
+1. only update after a variety of cleanups are performed (http://elinux.org/Jetson_TK1#Setting_up_a_new_board)
+    1. skip eMMC step (full flash is already available)
+    1. skip apt-get hold step (seems to have been resolved)
+    1. sudo apt-add-repository universe
+    1. sudo apt-get update
+    1. sudo apt-get install bash-completion command-not-found
+    1. gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', \
+    'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', \
+    'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
+1. install jetpack
 
-NVIDIA Embedded Systems webpage http://www.nvidia.com/object/embedded-systems.html
 
-Jetson TX1 Developer Kit http://www.nvidia.com/object/jetson-tx1-dev-kit.html
 
-Jetson TX1 EDU Discount Application Page http://www.nvidia.com/object/edu-discount.html 
+ 
