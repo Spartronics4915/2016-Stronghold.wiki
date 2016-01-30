@@ -22,11 +22,17 @@ To initialize a new jetson board: (see [jetson tk1 user guide](http://developer.
     1. skip apt-get hold step (seems to have been resolved)
     1. sudo apt-add-repository universe
     1. sudo apt-get update
+    1. sudo apt-get install git
     1. sudo apt-get install bash-completion command-not-found
     1. gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', \
     'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', \
     'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
-1. install jetpack (requires x64 ubuntu host)
+1. cleanup desktop
+    1. set time zone by clocking on the clock at right of menubar.
+    1. eliminate junk (amazon) from dock
+    1. add terminal to dock
+    2. change desktop background (via right-click), reduce size of dock via Launcher icon size
+1. install jetpack (requires x64 ubuntu host, instructions [here](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_User_Guide.pdf)
 
 
 
