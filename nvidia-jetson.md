@@ -32,7 +32,7 @@ To initialize a new jetson board: (see [jetson tk1 user guide](http://developer.
     1. eliminate junk (amazon) from dock
     1. add terminal to dock
     2. change desktop background (via right-click), reduce size of dock via Launcher icon size
-1. install jetpack (requires x64 ubuntu host, instructions [here](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_User_Guide.pdf))
+1. install jetpack for cuda, opencv and visionworks (requires x64 ubuntu host, instructions [here](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_User_Guide.pdf))
 1. install python binding for opencv: sudo apt-get install libopencv4tegra-python (see [forum thread] (https://devtalk.nvidia.com/default/topic/740390/tegra-jetson-gpu-accleration-in-opencv-))
 
 
