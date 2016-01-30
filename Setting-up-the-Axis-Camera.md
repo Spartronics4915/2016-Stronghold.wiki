@@ -1,5 +1,6 @@
-Requires Updated Software for LabView
+Reset the camera by unplugging, hold down the reset button, plug back in while holding reset button, this resets its IP address to 192.168.0.90
 
-Set Driver Station Computer's IP address to 192.168.0.5
+Go to that webpage to configure it, to set the name and IP to our official team number.
 
-Use Driver Station program Axis Camera Setup
+link to actual setup: https://wpilib.screenstepslive.com/s/
+
