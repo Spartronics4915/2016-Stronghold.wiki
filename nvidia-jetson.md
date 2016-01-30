@@ -14,7 +14,9 @@ To initialize a new jetson board: (see [jetson tk1 user guide](http://developer.
 
 1. plugin ethernet (dhcp), hdmi, keyboard, mouse
 1. plugin power
-1. login as ubuntu, password ubuntu
+1. check release in /etc/nvs_tegra_releease and run 'df -h'
+    * if release is less than 21, flash os
+    * if disk size is less than 14G, flash os (see jetpack, below)
 1. run 'sudo $HOME/NVIDIA_INSTALLER/installer.sh'
 1. reboot  (should log into GUI as user ubuntu)
 1. only update after a variety of cleanups are performed (see [wiki newboard setup] (http://elinux.org/Jetson_TK1#Setting_up_a_new_board))
