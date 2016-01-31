@@ -9,5 +9,8 @@ Camera will be important for aiding the driver to acquire the boulder, especiall
 Todo: 
 * Need to investigate how to interface the shooting mechanism to the vision system for targeting purposes.
 * Driver controls (separate intake/shooting joystick or combined joystick controls with w/ driving) and joysticks or other control interfaces (ex. d-pad) needs to be identified.
+* SmartDashboard will display the angle of the shooter: investigate displaying a number, or a visual angle indicator w/ a number.
+* Joystick controls to have presets to set the shooting angle for quick adjustments. Decide: does it make sense to 'save a preset' that driving team can use during the competition?
+* Joystick sensitivity for shooting angle adjustment should be easy to control. Investigate D-pad controller as an option for shooting controls.
 
 Here is a link to the onshape file, it might need to be shared with you. https://cad.onshape.com/documents/e82192ef293a4d04ae16431c/w/711f611c16e24dd0a56e21d3/e/86c5c04c0c7f4607855ff41d
