@@ -25,9 +25,9 @@ To initialize a new jetson board: (see [jetson tk1 user guide](http://developer.
     1. sudo apt-add-repository universe
     1. sudo apt-get update
     1. sudo apt-get install git
-    1. sudo apt-get install bash-completion command-not-found
-    1. gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope', \
-    'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope', \
+    1. sudo apt-get install bash-completion command-not-found tree
+    1. gsettings set com.canonical.Unity.Lenses disabled-scopes "['more_suggestions-amazon.scope',
+    'more_suggestions-u1ms.scope', 'more_suggestions-populartracks.scope', 'music-musicstore.scope',
     'more_suggestions-ebay.scope', 'more_suggestions-ubuntushop.scope', 'more_suggestions-skimlinks.scope']"
 1. cleanup desktop
     1. set time zone by clocking on the clock at right of menubar.
