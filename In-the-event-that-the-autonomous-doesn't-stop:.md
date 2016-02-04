@@ -1,0 +1,1 @@
+Use the roborio website on a supported browser and install microsoft silverlight. use the self test function to determine which encoders are working if any. Also get the wiring checked. Make sure that the encoders are being sampled multiple times. 
