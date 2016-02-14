@@ -24,8 +24,13 @@ We have 2 modes (Auto and Teleop). In Auto, the robot knows when it has crossed 
 
 ToDo
 On/off for the green LED ring and white spotlight(which we need to get). (software, relay(pwm))
+
 We need to get rid of some blobs using absolute elevation/position (from the gyro) and using history
+
 We need to check that AutoAim can control the launcher - dance2 mode
+
 We need a mounting device for the Jetson
+
 We need to deal with rebooting (automatically enter simpleblob mode
+
 We need scan capability (if we are in AutoAim mode and TargetsAcquired = false)
