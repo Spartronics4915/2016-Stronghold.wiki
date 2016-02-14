@@ -22,7 +22,12 @@ We have 2 modes (Auto and Teleop). In Auto, the robot knows when it has crossed 
 
 
 
+
+
+
+
 ToDo
+
 On/off for the green LED ring and white spotlight(which we need to get). (software, relay(pwm))
 
 We need to get rid of some blobs using absolute elevation/position (from the gyro) and using history
