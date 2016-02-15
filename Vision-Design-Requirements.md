@@ -16,9 +16,9 @@ The vision subteam will be responsible for the command for entering and exiting 
 
 During Competitions
 
-We have 2 modes (Auto and Teleop). In Auto, the robot knows when it has crossed the outer works. After this, we should enter AutoAim mode and shoot.
+We have 2 modes (Auto and Teleop). In Auto, the robot knows when it has crossed the outer works. After this, we should enter AutoAim mode and shoot. Knowing the initial position of the robot on the field is key to determining in which direction we should look for a target. Therefore we need to have a method in Auto to characterize initial position. The driver also wants a way to target the high goal OR the low goal, in both Auto and Teleop.
 
-
+In Teleop, when the driver enters AutoAim mode, we would like to have absolute position and direction values so that we can eliminate some vision targets.
 
 
 
