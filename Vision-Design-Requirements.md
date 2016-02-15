@@ -22,10 +22,6 @@ We have 2 modes (Auto and Teleop). In Auto, the robot knows when it has crossed 
 
 
 
-
-
-
-
 ToDo
 
 On/off for the green LED ring and white spotlight(which we need to get). (software, relay(pwm))
