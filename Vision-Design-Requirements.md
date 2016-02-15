@@ -1,17 +1,25 @@
-In order to have an AutoAim mode, the DriveTrain and IntakeLauncher subsystems will need to access the VisionState object. 
+In order to have an AutoAim mode, the DriveTrain and IntakeLauncher subsystems will need to access the VisionState object.
+   
+    //If not foo, act normally. If foo, we will invoke methods on the driveTrain and/or the IntakeLauncher
+    boolean foo = VisionState.getInstance().followTargetX(Robot.driveTrain)
+    boolean foo2 = VisionState.getInstance().followTargetY(Robot.IntakeLauncher)
 
-    VisionState.getInstance().TargetAcquired
+We did this because we are creating new states in the VisionState Object (scanning mode vs targeting mode)
+
+    //Not this way (we reworked this to privatize these fields)
+    VisionState.getInstance().TargetsAcquired
     VisionState.getInstance().TargetX
     VisionState.getInstance().TargetY
     VisionState.getInstance().AutoAimEnabled
+    //Do not use these four lines of code
 
-They will need to access the fields TargetX and TargetY, as shown above. TargetX and TargetY are the angles in degrees of the target point relative to the center of the field of view of the camera on the top of the launcher. The DriveTrain in AutoAim mode will adjust the direction that it's facing until TargetX is approximately 0. The IntakeLauncher in AutoAim mode will adjust its angle of elevation until TargetY is approximately 0. Then, either the driver will command the ball to launch or the IntakeLauncher code will command the ball to launch.
+They will need to access the fields TargetX and TargetY, as shown above (first way not second way). TargetX and TargetY are the angles in degrees of the target point relative to the center of the field of view of the camera on the top of the launcher. The DriveTrain in AutoAim mode will adjust the direction that it's facing until TargetX is approximately 0. The IntakeLauncher in AutoAim mode will adjust its angle of elevation until TargetY is approximately 0. Then, either the driver will command the ball to launch or the IntakeLauncher code will command the ball to launch.
 
 The vision subteam will be responsible for the command for entering and exiting AutoAim mode at the will of the driver. This command will be
 
-    AutoAimControlCommand(boolean AutoAim)
+    AutoAimControlCommand(boolean AutoAim, VisionState::TargetIdentifier)
 
-
+TargetIdentifier tells us whether the driver wants to shoot at the high goal or the low goal
 
 
 During Competitions
