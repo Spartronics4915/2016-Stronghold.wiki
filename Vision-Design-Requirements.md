@@ -17,7 +17,7 @@ They will need to access the fields TargetX and TargetY, as shown above (first w
 
 The vision subteam will be responsible for the command for entering and exiting AutoAim mode at the will of the driver. This command will be
 
-    AutoAimControlCommand(boolean AutoAim, VisionState::TargetIdentifier)
+    AutoAimControlCommand(boolean AutoAim, boolean HighLow)
 
 TargetIdentifier tells us whether the driver wants to shoot at the high goal or the low goal
 
@@ -37,8 +37,6 @@ On/off for the green LED ring and white spotlight(which we need to get). (softwa
 We need to get rid of some blobs using absolute elevation/position (from the gyro) and using history
 
 We need to check that AutoAim can control the launcher - dance2 mode
-
-We need a mounting device for the Jetson
 
 We need to deal with rebooting (automatically enter simpleblob mode
 
