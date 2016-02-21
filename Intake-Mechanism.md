@@ -16,12 +16,13 @@ Commands:
 
      IntakeBallCommand:
           This is the command to grab the ball, it spins the wheels inward, and stops spinning them after (10) seconds or 
-          until the limit switch in the back of the basket is pressed.
+          until the limit switch in the back of the basket is pressed. When it stops the launcher moves to a neutral
+          position.
 
      LaunchCommand:
           Triggers a series of methods that will launch the ball. First spins the wheels out, then          
           sequentially activates the servos, waits for (2) seconds(ball should be launched now), then retracts the
-          servos.
+          servos and moves the launcher to a neutral position.
 
 If a command is in the code but isn't mentioned here then either we aren't using it or I forgot to add it.
 
