@@ -22,7 +22,7 @@ Commands:
           until the limit switch in the back of the basket is pressed. When it stops the launcher moves to a neutral
           position.
 
-     LaunchCommandGroup:
+     LaunchBallCommandGroup:
           Triggers a series of commands that will launch the ball. The individual commands that are a part of this group 
           should not be used except for testing. This group starts by using SpinLaunchWheelsOutCommand to make the wheels 
           ready to launch the ball. Then there is a (.5) second wait to ensure the wheels get up to speed. Next there is 
