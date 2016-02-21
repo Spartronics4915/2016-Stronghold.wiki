@@ -19,7 +19,7 @@ Commands:
 
      IntakeBallCommand:
           This is the command to grab the ball, it spins the wheels inward, and stops spinning them after (10) seconds or 
-          until the limit switch in the back of the basket is pressed. When it stops the launcher moves to a neutral
+          when the limit switch in the back of the basket is pressed. When it stops the launcher moves to a neutral
           position.
 
      LaunchBallCommandGroup:
