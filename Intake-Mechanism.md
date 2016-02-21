@@ -11,7 +11,7 @@ Commands:
      AimWithLauncherCommand:
           The default command, allows the set point to be continuously manipulated by the joystick or by vision.
 
-     AimerGoToAngleCommand:
+     LauncherGoToAngleCommand:
           A command that takes a value in degrees and moves the launcher to that angle.
 
      LauncherGoToNeutralPositionCommand:
