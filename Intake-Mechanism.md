@@ -1,6 +1,7 @@
 The intake mechanism consists of two flywheels, a pneumatic, and the aimer. We access the the flywheels through CANTalon speed controllers. These are not using any advanced sensors. The flywheels will first spin inwards to bring the ball into the aimer. Then once the aimer has been aimed, the flywheels will spin outwards in order to launch the ball. The aimer is also controlled with a CANTalon. However, this motor is using a potentiometer and two limit switches. Lastly there is a pneumatic piston that shoves the ball into the flywheels when launching is desirable. 
 
 Commands: 
+     
      ActivateLauncherServoCommand:
           Moves the launcher servos to push the ball into the launch flywheels.
 
