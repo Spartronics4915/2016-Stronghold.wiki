@@ -14,6 +14,9 @@ Commands:
      AimerGoToAngleCommand:
           A command that takes a value in degrees and moves the launcher to that angle.
 
+     LauncherGoToNeutralPositionCommand:
+          Sets the launcher to whatever is defined as the neutral position, which at the moment is (20) degrees.
+
      IntakeBallCommand:
           This is the command to grab the ball, it spins the wheels inward, and stops spinning them after (10) seconds or 
           until the limit switch in the back of the basket is pressed. When it stops the launcher moves to a neutral
@@ -33,17 +36,3 @@ Commands:
 
 
 If a command is in the code but isn't mentioned here then either we aren't using it or I forgot to add it.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
