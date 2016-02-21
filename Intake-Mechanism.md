@@ -3,10 +3,10 @@ The intake mechanism consists of two flywheels, a pneumatic, and the aimer. We a
 Commands: 
      
      ActivateLauncherServoCommand:
-          Moves the launcher servos to push the ball into the launch flywheels.
+          Moves the launcher servos to push the ball into the launch flywheels. (test only)
 
      RetractLauncherServoCommand: 
-          Moves the launcher servos back to their neutral position.
+          Moves the launcher servos back to their neutral position. (test only)
 
      AimWithLauncherCommand:
           The default command, allows the set point to continuously manipulated by the joystick or by vision.
@@ -18,13 +18,9 @@ Commands:
           This is the command to grab the ball, it spins the wheels inward, and stops spinning them after (10) seconds or 
           until the limit switch in the back of the basket is pressed.
 
-     SpinLaunchWheelsOutCommand:
-          Spins the launch wheels out so that when the ball gets shoved into them it will be launched. Stops after (2) 
-          seconds.
-
-     LaunchBallCommandGroup:
-          Triggers a series of commands that will launch the ball. First spins the wheels out as a a parallel, then          
-          sequentially activates the servos, waits for (.5) seconds(ball should be launched now), then retracts the
+     LaunchCommand:
+          Triggers a series of methods that will launch the ball. First spins the wheels out, then          
+          sequentially activates the servos, waits for (2) seconds(ball should be launched now), then retracts the
           servos.
 
 If a command is in the code but isn't mentioned here then either we aren't using it or I forgot to add it.
