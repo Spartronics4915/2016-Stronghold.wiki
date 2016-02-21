@@ -27,6 +27,8 @@ Commands:
           sequentially activates the servos, waits for (.5) seconds(ball should be launched now), then retracts the
           servos.
 
+If a command is in the code but isn't mentioned here then either we aren't using it or I forgot to add it.
+
 
 
 
