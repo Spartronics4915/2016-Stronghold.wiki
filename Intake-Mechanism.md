@@ -24,6 +24,10 @@ Commands:
           sequentially activates the servos, waits for (2) seconds(ball should be launched now), then retracts the
           servos and moves the launcher to a neutral position.
 
+     StopWheelsCommand:
+          Stops the wheels in case they are moving and we want them to stop
+
+
 If a command is in the code but isn't mentioned here then either we aren't using it or I forgot to add it.
 
 
