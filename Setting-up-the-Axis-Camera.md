@@ -18,6 +18,7 @@ http://wpilib.screenstepslive.com/s/4485/m/24194/l/320463-using-the-axis-camera-
 Camera 2(For Robot 2):
 IP Address is "10.49.15.11" and mDNS is unknown/not working
 Settings are 30% Compression.
+
 Camera 1(For Robot 1): 
 IP Address is "10.49.15.11" and mDNS is "axis-camera4915" 
 Settings are 30% Compression and 90 Degrees Rotation
