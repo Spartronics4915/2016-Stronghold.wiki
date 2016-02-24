@@ -13,7 +13,10 @@ Axis-Camera Tool: On a computer with the driver station installed go to C:/Progr
 
 Renamed to axis-camera4915 following: 
 
-http://wpilib.screenstepslive.com/s/4485/m/24194/l/320463-using-the-axis-camera-at-single-network-events
+http://wpilib.screenstepslive.com/s/4485/m/24194/l/320463-using-the-axis-camera-at-single-network-even
+
+Renaming the axis camera to axis-camera4915:
+Find the ip for the access camera and inter it into a web browser. then go to "Setup --> System Options --> Networking -->  TCP/IP --> Advanced" and change the host name to "axis-camera4915"
 
 Camera 2(For Robot 1):
 IP Address is "10.49.15.97" and mDNS is unknown/not working
