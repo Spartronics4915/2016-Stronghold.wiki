@@ -2,6 +2,8 @@ Go to http://www.AndyMark.com/OM5Psetup, follow their instructions, use this for
 
 Install WinPCaP
 
+Necessary files have been copied over to the re-imaged driver station (formerly ATLAS driver station)
+
 Firmware image (ends in .bin) (2) (Do not try to open/run files)
 
 Change the IPv4 address to 10.49.15.1
