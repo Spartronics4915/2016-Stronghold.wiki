@@ -48,5 +48,5 @@ We need to be very careful to ensure that sampling the joystick throttle only ha
 Want more? 
 * [RobotPy Docs](http://robotpy.readthedocs.org/en/latest/wpilib/CANTalon.html)
 * [Mediocre WPI Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/CANTalon.html)
-* [Read the source code](https://usfirst.collab.net/gerrit/allwpilib)
-
+* Read the source code via
+    git clone https://usfirst.collab.net/gerrit/allwpilib
