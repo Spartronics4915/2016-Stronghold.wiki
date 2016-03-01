@@ -1,12 +1,14 @@
 Our 4 wheels are driven by 4 CANTalon-controlled motors.  These motors are connected to sensors to provide feedback for "closed-loop" modes of operation.  Our drivetrain employs [quadrature-encoders](https://en.wikipedia.org/wiki/Rotary_encoder) to keep the TalonSRX aware of what the motor has actually accomplished.  Two of the four CANTalons are configured in follow mode, so we need only operate on two of the four (one leader, one follower per side).  Device identifiers and initialization can be found in RobotMap.java.
 
-Binnur and Riyadth propose that we generally operate in Velocity mode (which is one of a few "closed-loop" modes. This leads to questions about how we should think about units of speed and distance and overlaps with requirements for interfaces for teleop (incl throttle), autonomous (with and without vision).
+Binnur and Riyadth propose that we generally operate in Velocity mode (which is one of a few "closed-loop" modes). This leads to questions about how we should think about units of speed and distance and overlaps with requirements for interfaces for teleop (incl throttle), autonomous (with and without vision).
 
 The executive summary:
 * we can employ DriveTrain:setMaxOutput to select a maximum speed.  Units are obscure:  encoder ticks per 100ms.
-* all calls to arcadeDrive should be on [-1, 1] signifying maximum backward-to-forward velocity.
+We need to be very careful to ensure that sampling the joystick throttle only happen in teleop mode.
+* all calls to arcadeDrive should be on [-1, 1] signifying maximum backward-to-forward velocity.  Note that these values presume that setMaxOutput has already been called to establish the legal range of outs.
 * velocity is in position ticks / 100ms.
 * in Speed mode, outputValue is in position change / 10ms.
+* we need to establish reasonable values to pass to setMaxOutput for teleop and for autonomous.
 
 **4915::DriveTrain** object implements lite cover functions atop WPI::RobotDrive:
 * constructed with only two motors (therefore follower mode is implied)
