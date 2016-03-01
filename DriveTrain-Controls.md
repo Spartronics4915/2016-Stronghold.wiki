@@ -11,9 +11,9 @@ The executive summary:
 **4915::DriveTrain** object implements lite cover functions atop WPI::RobotDrive:
 * constructed with only two motors (therefore follower mode is implied)
 * arcadeDrive(stick)  ==> robotDrive.arcadeDrive(stick)
-  * driveStraight(double speed) ==> robotDrive.arcadeDrive(speed, 0)
-  * turn(boolean left) ==> robotDrive.arcadeDrive(0, -.7);
-  * Stop()  ==> robotDrive.stopMotor();
+* driveStraight(double speed) ==> robotDrive.arcadeDrive(speed, 0)
+* turn(boolean left) ==> robotDrive.arcadeDrive(0, -.7);
+* stop()  ==> robotDrive.stopMotor();
 
 **WPI::RobotDrive** implements synchronization of 2 or 4 motors (2 in our case)
 * arcadeDrive(stick): calls stick.getX & getY presumably on [-1, 1]
