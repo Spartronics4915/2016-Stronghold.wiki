@@ -5,6 +5,8 @@ Binnur and Riyadth propose that we generally operate in Velocity mode (which is 
 The executive summary:
 * we can employ DriveTrain:setMaxOutput to select a maximum speed.  Units are obscure:  encoder ticks per 100ms.
 * all calls to arcadeDrive should be on [-1, 1] signifying maximum backward-to-forward velocity.
+* velocity is in position ticks / 100ms.
+* in Speed mode, outputValue is in position change / 10ms.
 
 **4915::DriveTrain** object implements lite cover functions atop WPI::RobotDrive:
 * constructed with only two motors (therefore follower mode is implied)
@@ -41,8 +43,8 @@ The executive summary:
       assumed and we don't currently call configEncoderCodesPerRev, so: speed is measured in "engineering units" 
       per minute.
 
-Want more? http://robotpy.readthedocs.org/en/latest/wpilib/CANTalon.html
-
-Velocity is in position ticks / 100ms.
-In Speed mode, outputValue is in position change / 10ms.
+Want more? 
+* [RobotPy Docs](http://robotpy.readthedocs.org/en/latest/wpilib/CANTalon.html)
+* [Mediocre WPI Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/CANTalon.html)
+* [Read the source code](https://usfirst.collab.net/gerrit/allwpilib)
 
