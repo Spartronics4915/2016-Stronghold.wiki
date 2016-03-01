@@ -7,8 +7,8 @@ The executive summary:
 We need to be very careful to ensure that sampling the joystick throttle only happen in teleop mode.
 * all calls to arcadeDrive should be on [-1, 1] signifying maximum backward-to-forward velocity.  Note that these values presume that setMaxOutput has already been called to establish the legal range of outputs.
 * we need to establish reasonable values to pass to setMaxOutput for teleop and for autonomous. Docs/code state:
-** speed is measured in position ticks / 100ms.
-** in speed mode, outputValue is in position change / 10ms.
+   * speed is measured in position ticks / 100ms. 
+   * in speed mode, outputValue is in position change / 10ms.
 
 **4915::DriveTrain** object implements lite cover functions atop WPI::RobotDrive:
 * constructed with only two motors (therefore follower mode is implied)
