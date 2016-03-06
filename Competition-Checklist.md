@@ -2,6 +2,7 @@
 
 - [ ] Re-Program the D-Link for the competition field
 - [ ] Code Version number should be ___________
+
 ### At the Pit:
 - [ ] Tether to the robot
 - [ ] Enable the robot to pressurize the air storage
