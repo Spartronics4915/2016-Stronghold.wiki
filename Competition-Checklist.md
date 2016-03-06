@@ -4,7 +4,7 @@
 - [ ] Code Version number should be ___________
 
 ### At the Pit:
-- [ ] Tether to the robot
+- [ ] Tether the robot
 - [ ] Enable the robot to pressurize the air storage
 - [ ] Check limit switches wires (Don't press them)
 - [ ] Verify the camera position on launcher 
