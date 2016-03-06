@@ -2,7 +2,7 @@
 
 - [ ] Re-Program the D-Link for the competition field
 - [ ] Code Version number should be ___________
-- [ ] At the Pit:
+### At the Pit:
 - [ ] Tether to the robot
 - [ ] Enable the robot to pressurize the air storage
 - [ ] Check limit switches wires (Don't press them)
@@ -34,7 +34,7 @@
 - [ ] Turn on robot (this may happen while robot being positioned)
 - [ ] Set up in specific location for autonomous
 
-Post-Match:
+### Post-Match:
 
 - [ ] Get cart
 - [ ] Pack up driver station
