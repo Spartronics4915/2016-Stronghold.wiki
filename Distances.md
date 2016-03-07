@@ -1,0 +1,1 @@
+From the midline to inner edge of the outer works, 84 inches approximately
