@@ -14,7 +14,7 @@ Range 20 through 199 is normally assigned by field DHCP server to other equipmen
 
 * 69 - Alex
 * 99 - Michaela  
-10.49.15.42 -- Tarkan  
+* 10.49.15.42 -- Tarkan  
   
   
   
