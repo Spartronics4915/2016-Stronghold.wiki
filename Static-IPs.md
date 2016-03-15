@@ -1,6 +1,9 @@
 IP address: 10.49.15.x
+
 Subnet mask: 255.255.255.0
+
 Range 1 through 19 is for robot, driver station, and equipment used in competition
+
 * 1 - radio
 * 2 - roborio
 * 5 - driver station
