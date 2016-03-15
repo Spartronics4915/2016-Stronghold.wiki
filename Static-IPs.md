@@ -1,4 +1,4 @@
-* 10.49.15.x
+10.49.15.x
 * 1 - radio
 * 2 - roborio
 * 5 - driver station
