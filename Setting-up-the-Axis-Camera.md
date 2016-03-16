@@ -18,10 +18,10 @@ http://wpilib.screenstepslive.com/s/4485/m/24194/l/320463-using-the-axis-camera-
 Renaming the axis camera to axis-camera4915:
 Find the ip for the access camera and inter it into a web browser. then go to "Setup --> System Options --> Networking -->  TCP/IP --> Advanced" and change the host name to "axis-camera4915"
 
-Camera 2(For Robot 1):
-IP Address is "10.49.15.97" and mDNS is unknown/not working
+Camera 2(For Backup Robo):
+IP Address is "10.49.15.97" and mDNS is Unknown
 Settings are 30% Compression and 240p.
 
-Camera 1(For Robot 2): 
+Camera 1(For ARES): 
 IP Address is "10.49.15.11" and mDNS is "axis-camera4915" 
-Settings are 30% Compression and 240p.
+Settings are 30% Compression and 360p.
