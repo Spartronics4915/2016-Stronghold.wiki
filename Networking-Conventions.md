@@ -19,7 +19,7 @@ Conventions:
     * linux network config:  
         * ifconfig eth0 10.49.15.3 netmask 255.255.255.0
         * route add can be used to update the routing table (but shouldn't be needed since all our traffic is local).
-    * 10.49.15.3 - primary spartronics jetson
+    * 10.49.15.10 - primary spartronics jetson
         * when running, our imgServer.py script serves images on port 5810  (see manual 4.10, rule 60)
     * 10.49.15.18 - dana's jetson
     * 10.49.15.19 - clint's jetson
