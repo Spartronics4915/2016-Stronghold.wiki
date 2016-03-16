@@ -1,3 +1,5 @@
+//Much of this is not relevant after the Change to Static IP's
+
 Goal: to  make  it as easy  as  possible to manage multiple IP  devices on multiple Robots.
 
 Problem:   FRC mandates the use of a particular IP routing scheme and requires a different scheme  for  at-home-use  and  during-competition-use.
