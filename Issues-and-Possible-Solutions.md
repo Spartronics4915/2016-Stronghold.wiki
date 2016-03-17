@@ -1,0 +1,1 @@
+Limit switches displaying open and closed erratically -> Two motor controllers might have the same port
